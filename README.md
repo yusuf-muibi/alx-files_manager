@@ -70,3 +70,7 @@ Start the Redis and MongoDB services on your system, then run the server with `y
 ## Documentation
 
 The endpoint table above is the current reference. Generated OpenAPI documentation is a possible future addition.
+
+## Credits
+
+The code and tests in this repository were written by Bezaleel Olakunori and come from [B3zaleel/alx-files_manager](https://github.com/B3zaleel/alx-files_manager). This copy is kept by Yusuf Muibi.
